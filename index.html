@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Raqamli Tech | Premium Digital Solutions</title>
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVIGATION -->
+    <nav id="navbar">
+      <div class="nav-container">
+        <a href="#" class="logo">Raqamli<span>Tech</span></a>
+        <div class="nav-links">
+          <a href="#services">Xizmatlar</a>
+          <a href="#process">Jarayon</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <a href="#contact" class="nav-cta">Bog'lanish</a>
+        <div class="mobile-toggle" onclick="toggleMenu()">
+          <i class="fas fa-bars"></i>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="hero">
+      <div class="glow-bg"></div>
+      <div class="container hero-content reveal">
+        <span class="badge">Raqamli Kelajak</span>
+        <h1>Biznesingizni<br />Raqamlashtiring</h1>
+        <p>
+          Eng so'nggi texnologiyalar va dizayn yordamida brendingizni yangi
+          bosqichga olib chiqamiz. Biznesingiz uchun eng zo'r IT yechimlar.
+        </p>
+        <div class="hero-btns">
+          <a href="#services" class="btn btn-primary">Xizmatlar</a>
+          <a href="#portfolio" class="btn btn-glass">Ishlarimizni ko'rish</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION (6 Items) -->
+    <section id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="badge">Bizning Ekspertiza</span>
+          <h2 class="section-title">Xizmatlar</h2>
+          <p>Har bir biznes uchun maxsus yechimlar.</p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- 1. Web Development -->
+          <div class="card reveal">
+            <div
+              class="card-icon"
+              style="background: rgba(99, 102, 241, 0.1); color: #6366f1"
+            >
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <h3>Web Dasturlash</h3>
+            <p>
+              Tezkor, SEO optimallashtirilgan va xavfsiz veb-saytlar yaratish.
+              Korporativ saytlar va Landing page.
+            </p>
+            <button
+              class="btn btn-glass"
+              onclick="openModal('Web Dasturlash', '$500 dan')"
+            >
+              Buyurtma berish <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+
+          <!-- 2. Mobile Apps -->
+          <div class="card reveal">
+            <div
+              class="card-icon"
+              style="background: rgba(168, 85, 247, 0.1); color: #a855f7"
+            >
+              <i class="fas fa-mobile-screen"></i>
+            </div>
+            <h3>Mobil Ilovalar</h3>
+            <p>
+              iOS va Android uchun qulay ilovalar. Foydalanuvchi tajribasiga
+              (UX) e'tibor qaratamiz.
+            </p>
+            <button
+              class="btn btn-glass"
+              onclick="openModal('Mobil Ilova', '$1200 dan')"
+            >
+              Buyurtma berish <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+
+          <!-- 3. UI/UX Design -->
+          <div class="card reveal">
+            <div
+              class="card-icon"
+              style="background: rgba(236, 72, 153, 0.1); color: #ec4899"
+            >
+              <i class="fas fa-pen-nib"></i>
+            </div>
+            <h3>UI/UX Dizayn</h3>
+            <p>
+              Estetik va funksional dizayn. Figma orqali prototiplash va
+              zamonaviy interfeys yaratish.
+            </p>
+            <button
+              class="btn btn-glass"
+              onclick="openModal('UI/UX Dizayn', '$300 dan')"
+            >
+              Buyurtma berish <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+
+          <!-- 4. SEO & Marketing -->
+          <div class="card reveal">
+            <div
+              class="card-icon"
+              style="background: rgba(34, 197, 94, 0.1); color: #22c55e"
+            >
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <h3>SEO & Marketing</h3>
+            <p>
+              Google qidiruv tizimida yuqori o'rinlarni egallash va ijtimoiy
+              tarmoqlarda reklama.
+            </p>
+            <button
+              class="btn btn-glass"
+              onclick="openModal('SEO & Marketing', '$200 dan')"
+            >
+              Buyurtma berish <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+
+          <!-- 5. Cloud & DevOps -->
+          <div class="card reveal">
+            <div
+              class="card-icon"
+              style="background: rgba(59, 130, 246, 0.1); color: #3b82f6"
+            >
+              <i class="fas fa-cloud"></i>
+            </div>
+            <h3>Cloud & DevOps</h3>
+            <p>
+              Bulutli serverlarni sozlash, xavfsizlik va loyihalarning barqaror
+              ishlashini ta'minlash.
+            </p>
+            <button
+              class="btn btn-glass"
+              onclick="openModal('Cloud & DevOps', 'Kelishilgan holda')"
+            >
+              Buyurtma berish <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+
+          <!-- 6. Support -->
+          <div class="card reveal">
+            <div
+              class="card-icon"
+              style="background: rgba(245, 158, 11, 0.1); color: #f59e0b"
+            >
+              <i class="fas fa-headset"></i>
+            </div>
+            <h3>Texnik Yordam</h3>
+            <p>
+              Loyihalarni 24/7 qo'llab-quvvatlash, yangilash va xatolarni
+              tuzatish xizmati.
+            </p>
+            <button
+              class="btn btn-glass"
+              onclick="openModal('Texnik Yordam', 'Oylik to\'lov')"
+            >
+              Buyurtma berish <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS SECTION (Added Length) -->
+    <section id="process">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Ish Jarayoni</h2>
+          <p>Biz bilan ishlash qanchalik oson ekanligini bilib oling.</p>
+        </div>
+
+        <div class="process-steps">
+          <div class="step reveal">
+            <span class="step-num">01</span>
+            <h3>Tahlil</h3>
+            <p>
+              Biznesingiz ehtiyojlarini o'rganamiz va raqobatchilarni tahlil
+              qilamiz.
+            </p>
+          </div>
+          <div class="step reveal">
+            <span class="step-num">02</span>
+            <h3>Dizayn</h3>
+            <p>
+              Zamonaviy va qulay interfeysni yaratamiz, siz tasdiqlagandan keyin
+              kodlashga o'tamiz.
+            </p>
+          </div>
+          <div class="step reveal">
+            <span class="step-num">03</span>
+            <h3>Ishga tushirish</h3>
+            <p>Loyihani serverga yuklaymiz va to'liq ishga tushiramiz.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step-num">04</span>
+            <h3>Qo'llab-quvvatlash</h3>
+            <p>Loyiha ishga tushgandan so'ng ham sizni yolg'iz qoldirmaymiz.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">So'nggi Ishlar</h2>
+        </div>
+        <div class="portfolio-grid">
+          <div class="work-item reveal">
+            <img
+              src="https://d7-invdn-com.investing.com/content/pic872030189c805bc8c8930710013b33f6."
+              alt="Work"
+            />
+            <div class="work-overlay">
+              <h3>FinTech Dashboard</h3>
+              <p>Web Platforma</p>
+            </div>
+          </div>
+          <div class="work-item reveal">
+            <img
+              src="https://avatars.mds.yandex.net/i?id=96c02d7942f92340428b5144ca0ccd22a1898844-12933346-images-thumbs&n=13"
+              alt="Work"
+            />
+            <div class="work-overlay">
+              <h3>Travel App</h3>
+              <p>Mobil Ilova</p>
+            </div>
+          </div>
+          <div class="work-item reveal">
+            <img
+              src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=800&q=80"
+              alt="Work"
+            />
+            <div class="work-overlay">
+              <h3>E-Commerce</h3>
+              <p>Internet Do'kon</p>
+            </div>
+          </div>
+          <div class="work-item reveal">
+            <img
+              src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=800&q=80"
+              alt="Work"
+            />
+            <div class="work-overlay">
+              <h3>Brand Identity</h3>
+              <p>Dizayn</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION (Added Length) -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Ko'p beriladigan savollar</h2>
+        </div>
+        <div class="faq-grid">
+          <div class="faq-item reveal">
+            <div class="faq-question" onclick="toggleFaq(this)">
+              <h3>Loyiha qancha vaqt davom etadi?</h3>
+              <i class="fas fa-plus"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Loyiha murakkabligiga qarab 2 haftadan 3 oygacha davom etishi
+                mumkin. Aniq muddatni tahlildan so'ng aytamiz.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <div class="faq-question" onclick="toggleFaq(this)">
+              <h3>To'lov qanday amalga oshiriladi?</h3>
+              <i class="fas fa-plus"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Odatda 50% oldindan, 50% ish tugagandan so'ng to'lanadi. Bank
+                o'tkazmasi yoki naqd pul.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <div class="faq-question" onclick="toggleFaq(this)">
+              <h3>Saytni o'zim boshqara olamanmi?</h3>
+              <i class="fas fa-plus"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Ha, biz boshqarish paneli (CMS) bilan ta'minlaymiz va
+                ishlatishni o'rgatamiz.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section id="cta-section">
+      <div class="container reveal">
+        <div class="cta-box">
+          <h2>Hamkorlikka tayyormisiz?</h2>
+          <p>
+            Biznesingizni yangi bosqichga olib chiqish uchun bugun bog'laning.
+          </p>
+          <a
+            href="https://raqamli-techs.netlify.app"
+            target="_blank"
+            class="btn btn-primary"
+            >Bepul konsultatsiya</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#" class="logo">Raqamli<span>Tech</span></a>
+            <p>Raqamli dunyoda ishonchli hamkor.</p>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-telegram"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Kompaniya</h4>
+            <ul>
+              <li><a href="#">Biz haqimizda</a></li>
+              <li><a href="#">Karyera</a></li>
+              <li><a href="#">Blog</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Xizmatlar</h4>
+            <ul>
+              <li><a href="#">Web Dasturlash</a></li>
+              <li><a href="#">Mobil Ilovalar</a></li>
+              <li><a href="#">Dizayn</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Bog'lanish</h4>
+            <ul>
+              <li><a href="#">info@raqamlitech.uz</a></li>
+              <li><a href="#">+998 90 123 45 67</a></li>
+              <li><a href="#">Toshkent, O'zbekiston</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="copyright">
+          &copy; 2023 Raqamli Tech. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <!-- WHATSAPP FLOAT -->
+    <a href="https://wa.me/998901234567" class="whatsapp-float" target="_blank">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- MODAL -->
+    <div id="orderModal" class="modal">
+      <div class="modal-content">
+        <button class="close-modal" onclick="closeModal()">&times;</button>
+        <h3 style="margin-bottom: 10px; font-size: 1.5rem">Buyurtma berish</h3>
+        <p
+          id="modalServiceName"
+          style="
+            color: var(--accent-primary);
+            font-weight: 600;
+            margin-bottom: 20px;
+          "
+        ></p>
+
+        <form onsubmit="submitOrder(event)">
+          <div class="form-group">
+            <label class="form-label">Ismingiz</label>
+            <input
+              type="text"
+              class="form-input"
+              placeholder="Ismingizni kiriting"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Telefon raqam</label>
+            <input
+              type="tel"
+              class="form-input"
+              placeholder="+998 90 123 45 67"
+              required
+            />
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%">
+            Yuborish
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+  </body>
+</html>
